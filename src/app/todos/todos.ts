@@ -21,7 +21,7 @@ export class Todos {
   }
   deleteOneTodo(id: number) {
     if (confirm('êtes-vous sûr de vouloir supprimer cette tâche ?')) {
-      this.todos = this.todos.filter((t) => t.id !== id);
+      this.todos = this.todos.filter( (t) => t.id !== id);
     }
   }
 }
